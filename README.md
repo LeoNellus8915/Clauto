@@ -9,9 +9,7 @@ Pannello desktop per Claude Code. I file da scaricare sono nella sezione **Relea
 
 ## Mac
 
-1. Scarica lo zip giusto (menu Apple → **Informazioni su questo Mac**):
-   - chip Apple (M1, M2, M3, M4...): `...-mac-arm64.zip`
-   - processore Intel: `...-mac-x64.zip`
+1. Scarica `...-mac-arm64.zip` (per i Mac con chip Apple: M1, M2, M3, M4...).
 2. Lascialo nella cartella **Download** e fai doppio clic: compare **Clauto**.
 3. Se Clauto è già aperto, chiudilo (⌘Q).
 4. Apri il **Terminale** (premi ⌘+Spazio, scrivi `Terminale`, premi Invio).
