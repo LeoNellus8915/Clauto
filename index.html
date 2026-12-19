@@ -43,21 +43,17 @@
   </ol>
 </details>
 <details id="guida-mac">
-  <summary>Mac (prima installazione)</summary>
+  <summary>Mac</summary>
   <ol>
     <li>Lascia lo zip nella cartella <b>Download</b> e fai doppio clic: compare <b>Clauto</b>.</li>
     <li>Se Clauto è già aperto, chiudilo (⌘Q).</li>
     <li>Apri il <b>Terminale</b> (⌘+Spazio, scrivi <code>Terminale</code>, Invio).</li>
     <li>Incolla questa riga e premi Invio:</li>
   </ol>
-  <pre id="riga">[ -d ~/Downloads/Clauto.app ] &amp;&amp; rm -rf /Applications/Clauto.app &amp;&amp; mv ~/Downloads/Clauto.app /Applications/ &amp;&amp; xattr -cr /Applications/Clauto.app &amp;&amp; codesign --force --deep --sign - /Applications/Clauto.app &amp;&amp; open /Applications/Clauto.app</pre>
+  <pre id="riga">cd ~/Downloads &amp;&amp; { [ -d Clauto.app ] || unzip -oq Clauto-*-mac-arm64.zip; } &amp;&amp; rm -rf /Applications/Clauto.app &amp;&amp; mv Clauto.app /Applications/ &amp;&amp; xattr -cr /Applications/Clauto.app &amp;&amp; codesign --force --deep --sign - /Applications/Clauto.app &amp;&amp; open /Applications/Clauto.app</pre>
   <button type="button" class="bottone copia" id="copia">Copia la riga</button>
 </details>
 <p>Dopo la prima installazione Clauto si aggiorna da solo, col pulsante <b>Aggiorna</b>.</p>
-
-<h2>Account Google</h2>
-<p>Se colleghi il tuo account Google, Clauto mostra le tue email di Gmail, i tuoi eventi di Google Calendar e i tuoi file di Google Drive. L'accesso parte in sola lettura; le modifiche richiedono un secondo consenso.</p>
-<p lang="en"><em>Clauto is a desktop app for Claude Code. If you connect your Google account, it shows your Gmail messages, Calendar events and Drive files. Access starts read-only; making changes requires a second consent.</em></p>
 
 <footer>
   <a href="privacy.html">Informativa sulla privacy / Privacy policy</a> ·
