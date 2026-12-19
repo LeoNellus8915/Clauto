@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clauto – Scarica per Windows e Mac</title>
+<meta name="description" content="Clauto è un'app desktop per Windows e Mac che offre un ambiente di lavoro per Claude Code.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.png" alt="">
+  <h1>Clauto</h1>
+  <p class="sotto">Un'app desktop per Windows e Mac che offre un ambiente di lavoro per Claude Code, con il tuo abbonamento Claude (Pro o Max).</p>
+</header>
+
+<div class="scarica">
+  <section class="scheda" id="win">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zM13 4l8-1.2v8.7h-8zM3 14h7.5v7L3 19.9zM13 14h8v8.2L13 21z"/></svg>
+    <h2>Windows</h2>
+    <p>Windows 10 e 11 · installer .exe</p>
+    <a class="bottone" href="https://github.com/LeoNellus8915/Clauto/releases">Scarica per Windows</a>
+    <p class="peso"></p>
+  </section>
+  <section class="scheda" id="mac">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>
+    <h2>Mac</h2>
+    <p>Chip Apple (M1 e successivi, ARM) · .zip</p>
+    <a class="bottone" href="https://github.com/LeoNellus8915/Clauto/releases">Scarica per Mac</a>
+    <p class="peso"></p>
+  </section>
+</div>
+<p class="versione" id="versione" aria-live="polite">Cerco l'ultima versione…</p>
+
+<h2>Installazione</h2>
+<details id="guida-win">
+  <summary>Windows</summary>
+  <ol>
+    <li>Apri il file <code>.exe</code> scaricato.</li>
+    <li>Se compare «Windows ha protetto il PC»: <b>Ulteriori informazioni</b> → <b>Esegui comunque</b>.</li>
+  </ol>
+</details>
+<details id="guida-mac">
+  <summary>Mac (prima installazione)</summary>
+  <ol>
+    <li>Lascia lo zip nella cartella <b>Download</b> e fai doppio clic: compare <b>Clauto</b>.</li>
+    <li>Se Clauto è già aperto, chiudilo (⌘Q).</li>
+    <li>Apri il <b>Terminale</b> (⌘+Spazio, scrivi <code>Terminale</code>, Invio).</li>
+    <li>Incolla questa riga e premi Invio:</li>
+  </ol>
+  <pre id="riga">[ -d ~/Downloads/Clauto.app ] &amp;&amp; rm -rf /Applications/Clauto.app &amp;&amp; mv ~/Downloads/Clauto.app /Applications/ &amp;&amp; xattr -cr /Applications/Clauto.app &amp;&amp; codesign --force --deep --sign - /Applications/Clauto.app &amp;&amp; open /Applications/Clauto.app</pre>
+  <button type="button" class="bottone copia" id="copia">Copia la riga</button>
+</details>
+<p>Dopo la prima installazione Clauto si aggiorna da solo, col pulsante <b>Aggiorna</b>.</p>
+
+<h2>Account Google</h2>
+<p>Se colleghi il tuo account Google, Clauto mostra le tue email di Gmail, i tuoi eventi di Google Calendar e i tuoi file di Google Drive. L'accesso parte in sola lettura; le modifiche richiedono un secondo consenso.</p>
+<p lang="en"><em>Clauto is a desktop app for Claude Code. If you connect your Google account, it shows your Gmail messages, Calendar events and Drive files. Access starts read-only; making changes requires a second consent.</em></p>
+
+<footer>
+  <a href="privacy.html">Informativa sulla privacy / Privacy policy</a> ·
+  <a href="https://github.com/LeoNellus8915/Clauto/releases">Tutte le versioni</a><br>
+  Contatto: <a href="mailto:leonellus8915@gmail.com">leonellus8915@gmail.com</a>
+</footer>
+</main>
+<script src="scarica.js"></script>
+</body>
+</html>
