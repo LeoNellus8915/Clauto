@@ -10,6 +10,29 @@ if (mio) {
   document.getElementById('guida-' + mio).open = true;
 }
 
+// apertura e chiusura fluide delle guide (un clic durante il movimento lo inverte)
+const fermo = matchMedia('(prefers-reduced-motion: reduce)');
+for (const d of document.querySelectorAll('details')) {
+  const titolo = d.querySelector('summary');
+  let moto;
+  titolo.addEventListener('click', (e) => {
+    if (fermo.matches || !d.animate) return;
+    e.preventDefault();
+    const da = d.offsetHeight;
+    const apri = !d.open || d.classList.contains('chiude');
+    moto?.cancel();
+    d.classList.toggle('chiude', !apri);
+    if (apri) d.open = true;
+    const a = apri ? d.offsetHeight : titolo.offsetHeight + d.offsetHeight - d.clientHeight;
+    moto = d.animate({ height: [da + 'px', a + 'px'] }, { duration: 280, easing: 'ease', fill: 'forwards' });
+    moto.onfinish = () => {
+      if (!apri) d.open = false;
+      d.classList.remove('chiude');
+      moto.cancel();
+    };
+  });
+}
+
 document.getElementById('copia').addEventListener('click', async (e) => {
   try {
     await navigator.clipboard.writeText(document.getElementById('riga').textContent);

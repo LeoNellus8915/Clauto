@@ -18,8 +18,16 @@ h2{font-size:20px;margin:40px 0 12px}
 .bottone{display:block;margin-top:14px;padding:13px 18px;border-radius:10px;background:var(--accent);color:#fff;font:600 16px/1.4 inherit;text-decoration:none;border:0;cursor:pointer}
 .bottone:hover{filter:brightness(1.08)}
 .versione{text-align:center;color:var(--muted);margin-top:16px;font-size:14px}
-details{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-top:12px}
-summary{cursor:pointer;font-weight:600}
+details{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-top:12px;overflow:hidden;transition:border-color .2s}
+details:hover{border-color:var(--muted)}
+summary{cursor:pointer;font-weight:600;padding:14px 0;display:flex;justify-content:space-between;align-items:center;list-style:none;user-select:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:7px;height:7px;margin-right:4px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .28s ease}
+details[open]:not(.chiude) summary::after{transform:rotate(225deg)}
+details ol{margin:0 0 16px;padding-left:22px}
+details pre{margin:0 0 12px}
+details .copia{margin-bottom:16px}
+@media (prefers-reduced-motion:reduce){summary::after{transition:none}}
 pre{background:var(--bg3);border-radius:8px;padding:12px;white-space:pre-wrap;word-break:break-all;font:13px/1.5 Consolas,"SF Mono",monospace}
 .copia{display:inline-block;margin:0;padding:8px 14px;font-size:14px}
 footer{margin-top:40px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:14px;text-align:center}
