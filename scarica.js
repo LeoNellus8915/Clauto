@@ -7,7 +7,6 @@ const ua = navigator.userAgent;
 const mio = /Windows/.test(ua) ? 'win' : /Macintosh/.test(ua) && navigator.maxTouchPoints < 2 ? 'mac' : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux' : '';
 if (mio) {
   document.getElementById(mio).classList.add('tuo');
-  document.getElementById('guida-' + mio).open = true;
 }
 
 // apertura e chiusura fluide delle guide (un clic durante il movimento lo inverte)
