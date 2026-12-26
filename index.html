@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clauto – Scarica per Windows e Mac</title>
-<meta name="description" content="Clauto è un ambiente di lavoro completo per Windows e Mac, tutto in un'unica app.">
+<title>Clauto – Scarica per Windows, Mac e Linux</title>
+<meta name="description" content="Clauto è un ambiente di lavoro completo per Windows, Mac e Linux, tutto in un'unica app.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="stile.css">
 </head>
@@ -13,7 +13,7 @@
 <header>
   <img src="icon.png" alt="">
   <h1>Clauto</h1>
-  <p class="sotto">Un ambiente di lavoro completo per Windows e Mac, tutto in un'unica app.</p>
+  <p class="sotto">Un ambiente di lavoro completo per Windows, Mac e Linux, tutto in un'unica app.</p>
 </header>
 
 <div class="scarica">
@@ -29,6 +29,13 @@
     <h2>Mac</h2>
     <p>Chip Apple (M1 e successivi, ARM) · .zip</p>
     <a class="bottone" href="https://github.com/LeoNellus8915/Clauto/releases">Scarica per Mac</a>
+    <p class="peso"></p>
+  </section>
+  <section class="scheda" id="linux">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
+    <h2>Linux</h2>
+    <p>Ubuntu, Mint, Debian (64 bit) · .deb</p>
+    <a class="bottone" href="https://github.com/LeoNellus8915/Clauto/releases">Scarica per Linux</a>
     <p class="peso"></p>
   </section>
 </div>
@@ -52,6 +59,13 @@
   </ol>
   <pre id="riga">cd ~/Downloads &amp;&amp; { [ -d Clauto.app ] || unzip -oq Clauto-*-mac-arm64.zip; } &amp;&amp; rm -rf /Applications/Clauto.app &amp;&amp; mv Clauto.app /Applications/ &amp;&amp; xattr -cr /Applications/Clauto.app &amp;&amp; codesign --force --deep --sign - /Applications/Clauto.app &amp;&amp; open /Applications/Clauto.app</pre>
   <button type="button" class="bottone copia" id="copia">Copia la riga</button>
+</details>
+<details id="guida-linux">
+  <summary>Linux</summary>
+  <ol>
+    <li>Fai doppio clic sul file <code>.deb</code> scaricato e premi <b>Installa</b> (ti chiede la password del computer).</li>
+    <li>Apri <b>Clauto</b> dal menu delle applicazioni.</li>
+  </ol>
 </details>
 <p>Dopo la prima installazione Clauto si aggiorna da solo, col pulsante <b>Aggiorna</b>.</p>
 
